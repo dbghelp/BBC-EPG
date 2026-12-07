@@ -51,8 +51,8 @@
 	</programme>
 	<programme channel="bbcone" start="20261207093000 +0000" stop="20261207104500 +0000">
 		<title>Morning Live - Series 8: 07/12/2026</title>
-		<desc>Conversation, advice and tips to make your day that little bit easier.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0nhggnm.jpg" />
+		<desc>Helen and Rick are joined by Kate Humble to celebrate 25 years of presenting Animal Park.</desc>
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0prxlk5.jpg" />
 	</programme>
 	<programme channel="bbcone" start="20261207104500 +0000" stop="20261207111500 +0000">
 		<title>Farm 999 - Series 1: 8. Banned Blood Sport and Spontaneous Combustion on a Farm</title>
@@ -128,7 +128,7 @@
 	</programme>
 	<programme channel="bbcone" start="20261207190000 +0000" stop="20261207193000 +0000">
 		<title>The One Show - 07/12/2026</title>
-		<desc>Roman Kemp and Lauren Laverne bring you the stories that matter from across the country.</desc>
+		<desc>John Nellis, Katya Jones, Stephen Mulhern and Jordan Firstman join Roman and Lauren.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0p4hsgz.jpg" />
 	</programme>
 	<programme channel="bbcone" start="20261207193000 +0000" stop="20261207200000 +0000">
@@ -1255,7 +1255,7 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0g6j1tq.jpg" />
 	</programme>
 	<programme channel="bbctwo" start="20261211123000 +0000" stop="20261211130000 +0000">
-		<title>Political Thinking with Nick Robinson - Series 3: 25. Political Thinking with Nick Robinson</title>
+		<title>Political Thinking with Nick Robinson - Series 3: 11/12/2026</title>
 		<desc>Nick Robinson in conversation with people who influence our political thinking.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0m1pcwp.jpg" />
 	</programme>
@@ -1361,7 +1361,7 @@
 	</programme>
 	<programme channel="bbcthree" start="20261207190000 +0000" stop="20261207190500 +0000">
 		<title>The Catch Up - 07/12/2026</title>
-		<desc>A round-up of the day's news.</desc>
+		<desc>A round-up of the day's news with Ben Henley.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0m3sddg.jpg" />
 	</programme>
 	<programme channel="bbcthree" start="20261207190500 +0000" stop="20261207193000 +0000">
@@ -4112,9 +4112,9 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p07tlzxb.jpg" />
 	</programme>
 	<programme channel="cbeebies" start="20261208185000 +0000" stop="20261208185800 +0000">
-		<title>CBeebies Bedtime Stories - F-J: Tom Hardy - The Christmas Pine</title>
-		<desc>Join Tom Hardy for a Christmassy Bedtime Story about a little pine tree.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0bcddk2.jpg" />
+		<title>CBeebies Bedtime Stories - P-T: Joanna Page - Snow</title>
+		<desc>Join Joanna Page for a wintry story about a little boy who wants to play in the snow.</desc>
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p07y5pff.jpg" />
 	</programme>
 	<programme channel="cbeebies" start="20261208185800 +0000" stop="20261209053000 +0000">
 		<title>This Is CBeebies - This Is CBeebies</title>
@@ -5316,9 +5316,9 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p03kdy73.jpg" />
 	</programme>
 	<programme channel="bbcscotland" start="20261207230000 +0000" stop="20261207233000 +0000">
-		<title>Scotcast - 07/12/2026</title>
-		<desc>Conversation about Scotland’s biggest news stories, hosted by Martin Geissler.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0mdqwpf.jpg" />
+		<title>Scotcast - Where will Peter Murrell’s money go?</title>
+		<desc>Martin Geissler hears about the latest court hearing involving Peter Murrell.</desc>
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0mk6vmp.jpg" />
 	</programme>
 	<programme channel="bbcscotland" start="20261207233000 +0000" stop="20261208000000 +0000">
 		<title>The Chief - Series 2: 4. The Van</title>
@@ -5640,10 +5640,15 @@
 		<desc>All the big stories, live as they happen, presented by Lucy Hockings.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fnmx95.jpg" />
 	</programme>
-	<programme channel="bbcnews" start="20261207130000 +0000" stop="20261207140000 +0000">
-		<title>BBC News at One - 07/12/2026</title>
-		<desc>The latest national and international news from the BBC.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fk7mhm.jpg" />
+	<programme channel="bbcnews" start="20261207130000 +0000" stop="20261207133000 +0000">
+		<title>BBC News Now - 07/12/2026</title>
+		<desc>All the big stories, live as they happen, presented by Lucy Hockings.</desc>
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fnmx95.jpg" />
+	</programme>
+	<programme channel="bbcnews" start="20261207133000 +0000" stop="20261207140000 +0000">
+		<title>BBC News Now - 07/12/2026</title>
+		<desc>All the big stories, live as they happen, presented by Lucy Hockings.</desc>
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fnmx95.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261207140000 +0000" stop="20261207143000 +0000">
 		<title>BBC News Now - 07/12/2026</title>
@@ -5666,9 +5671,9 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fpbn2v.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261207153000 +0000" stop="20261207160000 +0000">
-		<title>Verified Live - 07/12/2026</title>
-		<desc>Matthew Amroliwala presents all the latest global and UK news, live from London.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fpbn2v.jpg" />
+		<title>BBC News - 07/12/2026</title>
+		<desc>The latest news from the BBC.</desc>
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fj0528.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261207160000 +0000" stop="20261207163000 +0000">
 		<title>Verified Live - 07/12/2026</title>
@@ -5756,9 +5761,9 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fj0528.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261208003000 +0000" stop="20261208010000 +0000">
-		<title>Newscast - 08/12/2026</title>
-		<desc>Lighthearted discussion of the day's news.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0p86f7y.png" />
+		<title>Newscast - Can the NHS Stop Treating Patients in Corridors?</title>
+		<desc>The government wants the NHS to stop treating patients in makeshift care settings. </desc>
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0przqf5.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261208010000 +0000" stop="20261208013000 +0000">
 		<title>BBC News - 08/12/2026</title>
@@ -6806,9 +6811,9 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fj0528.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261212023000 +0000" stop="20261212030000 +0000">
-		<title>The Climate Question - How Do You Build a Climate Friendly City?</title>
-		<desc>Cities are on the front line of climate change. So how can mayors keep urban areas safe?</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0nc7wt0.jpg" />
+		<title>John Simpson - 60 Years at the BBC</title>
+		<desc>BBC World Affairs editor John Simpson looks back at his extraordinary 60-year career.</desc>
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pd6s90.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261212030000 +0000" stop="20261212033000 +0000">
 		<title>BBC News - 12/12/2026</title>
@@ -6836,14 +6841,14 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fj0528.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261212053000 +0000" stop="20261212060000 +0000">
-		<title>AI Decoded - 12/12/2026</title>
-		<desc>Exploring and unpacking the world of artificial intelligence.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0l50q1s.jpg" />
+		<title>The Interview: Navi Pillay</title>
+		<desc>Lucy Hockings speaks to Navi Pillay, winner of the Nobel Peace Prize.</desc>
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0bvs4dq.jpg" />
 	</programme>
 	<programme channel="bbcparliament" start="20261207060000 +0000" stop="20261207084000 +0000">
 		<title>Westminster Hall - 03/12/2026</title>
 		<desc>House of Commons proceedings in Westminster Hall, from Thursday 3 December.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p01lcnfb.jpg" />
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pry3bb.jpg" />
 	</programme>
 	<programme channel="bbcparliament" start="20261207084000 +0000" stop="20261207092500 +0000">
 		<title>Northern Ireland Assembly - Education Questions</title>
@@ -6873,47 +6878,77 @@
 	<programme channel="bbcparliament" start="20261207122500 +0000" stop="20261207140000 +0000">
 		<title>Select Committees - Lords Constitution Committee on the UK's Constitutional Safeguards</title>
 		<desc>The Lords Constitution select committee session on the UK's constitutional safeguards.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p04bplqj.jpg" />
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0prz2ns.jpg" />
 	</programme>
 	<programme channel="bbcparliament" start="20261207140000 +0000" stop="20261207143000 +0000">
 		<title>Northern Ireland Assembly - Executive Office Questions</title>
 		<desc>Questions in the Northern Ireland Assembly to deputy first minister Emma Little-Pengelly.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p080kls2.jpg" />
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0prz8z2.jpg" />
 	</programme>
-	<programme channel="bbcparliament" start="20261207143000 +0000" stop="20261207153000 +0000">
+	<programme channel="bbcparliament" start="20261207143000 +0000" stop="20261207154000 +0000">
 		<title>House of Commons - Home Office Questions</title>
 		<desc>Coverage of questions to Shabana Mahmood on Monday 7 December.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p080fyn9.jpg" />
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0przcfn.jpg" />
 	</programme>
-	<programme channel="bbcparliament" start="20261207153000 +0000" stop="20261207223000 +0000">
+	<programme channel="bbcparliament" start="20261207154000 +0000" stop="20261207164000 +0000">
+		<title>House of Commons - Poundland Statement</title>
+		<desc>Coverage of a statement on Poundland's collapse into administration, on Monday 7 December.</desc>
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0przgzd.jpg" />
+	</programme>
+	<programme channel="bbcparliament" start="20261207164000 +0000" stop="20261207174000 +0000">
+		<title>House of Commons - Ukraine Statement</title>
+		<desc>A statement on the current situation in Ukraine, with defence secretary Wes Streeting.</desc>
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0przj31.jpg" />
+	</programme>
+	<programme channel="bbcparliament" start="20261207174000 +0000" stop="20261207223000 +0000">
 		<title>House of Commons - 07/12/2026</title>
 		<desc>Coverage of the day's proceedings in the House of Commons on Monday 7 December.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p080fyn9.jpg" />
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0przlgl.jpg" />
 	</programme>
 	<programme channel="bbcparliament" start="20261207223000 +0000" stop="20261207231500 +0000">
 		<title>Northern Ireland Assembly - Executive Office Questions</title>
 		<desc>Questions in the Northern Ireland Assembly to deputy first minister Emma Little-Pengelly.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p080kls2.jpg" />
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0prz8z2.jpg" />
 	</programme>
 	<programme channel="bbcparliament" start="20261207231500 +0000" stop="20261208000000 +0000">
 		<title>Lords Questions - 07/12/2026</title>
 		<desc>Questions in the House of Lords to government ministers on Monday 7 December.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p080fz9n.jpg" />
 	</programme>
-	<programme channel="bbcparliament" start="20261208000000 +0000" stop="20261208070000 +0000">
-		<title>House of Lords - 07/12/2026</title>
-		<desc>Business in the House of Lords on Monday 7 December.</desc>
+	<programme channel="bbcparliament" start="20261208000000 +0000" stop="20261208004500 +0000">
+		<title>House of Lords - Courts and Tribunals Bill</title>
+		<desc>A debate on the third reading of the Courts and Tribunals Bill, on Monday 7 December.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p080fyr1.jpg" />
 	</programme>
-	<programme channel="bbcparliament" start="20261208070000 +0000" stop="20261208080000 +0000">
+	<programme channel="bbcparliament" start="20261208004500 +0000" stop="20261208024500 +0000">
+		<title>House of Lords - Public Office Bill, Part 1</title>
+		<desc>Coverage of a debate on the report stage of the Public Office (Accountability) Bill.</desc>
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p080fyr1.jpg" />
+	</programme>
+	<programme channel="bbcparliament" start="20261208024500 +0000" stop="20261208044500 +0000">
+		<title>House of Lords - Public Office Bill, Part 2</title>
+		<desc>Coverage of a debate on the report stage of the Public Office (Accountability) Bill.</desc>
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p080fyr1.jpg" />
+	</programme>
+	<programme channel="bbcparliament" start="20261208044500 +0000" stop="20261208054500 +0000">
+		<title>House of Lords - Public Office Bill, Part 3</title>
+		<desc>Coverage of a debate on the report stage of the Public Office (Accountability) Bill.</desc>
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p080fyr1.jpg" />
+	</programme>
+	<programme channel="bbcparliament" start="20261208054500 +0000" stop="20261208070000 +0000">
+		<title>House of Lords - Cyber Security and Resilience Bill</title>
+		<desc>A debate on amendments made in the Commons to the Cyber Security and Resilience Bill.</desc>
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p080fyr1.jpg" />
+	</programme>
+	<programme channel="bbcparliament" start="20261208070000 +0000" stop="20261208081000 +0000">
 		<title>House of Commons - Home Office Questions</title>
 		<desc>Coverage of questions to Shabana Mahmood on Monday 7 December.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p080fyn9.jpg" />
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0przcfn.jpg" />
 	</programme>
-	<programme channel="bbcparliament" start="20261208080000 +0000" stop="20261208100000 +0000">
-		<title>House of Commons - 07/12/2026</title>
-		<desc>Highlights of proceedings in the House of Commons from Monday 7 December.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p080fyn9.jpg" />
+	<programme channel="bbcparliament" start="20261208081000 +0000" stop="20261208100000 +0000">
+		<title>Select Committees - Public Accounts Committee on the BBC</title>
+		<desc>The Public Accounts committee session on the BBC efficiency and transformation programme.</desc>
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0prqlh3.jpg" />
 	</programme>
 	<programme channel="bbcparliament" start="20261208100000 +0000" stop="20261208113000 +0000">
 		<title>Select Committees - Digital, Culture, Media and Sport Committee on Non-Disclosure Agreements</title>
@@ -7113,7 +7148,7 @@
 	<programme channel="bbcparliament" start="20261212043000 +0000" stop="20261212051500 +0000">
 		<title>Northern Ireland Assembly - Executive Office Questions</title>
 		<desc>Questions in the Northern Ireland Assembly to deputy first minister Emma Little-Pengelly.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p080kls2.jpg" />
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0prz8z2.jpg" />
 	</programme>
 	<programme channel="bbcparliament" start="20261212051500 +0000" stop="20261212060000 +0000">
 		<title>Northern Ireland Assembly - 11/12/2026</title>
@@ -7674,7 +7709,7 @@
 	<programme channel="bbcalba" start="20261211210000 +0000" stop="20261211231500 +0000">
 		<title>Na Trads - 2026: Episode 1</title>
 		<desc>Duaisean ceòl traidiseanta na h-Alba, 2026. Scotland’s traditional music awards, 2026.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0dlxjw3.jpg" />
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0prx6v2.jpg" />
 	</programme>
 	<programme channel="bbcalba" start="20261211231500 +0000" stop="20261211232500 +0000">
 		<title>Faodail: Beatha nan Eilean (Shorts) - 2. Àrach | Upbringing</title>
@@ -7873,7 +7908,7 @@
 	</programme>
 	<programme channel="s4c" start="20261207140500 +0000" stop="20261207150000 +0000">
 		<title>Prynhawn Da - Mon, 07 Dec 2026</title>
-		<desc>Cyfres gylchgrawn gydag eitemau am lyfrau, coginio, ffasiwn a chyngor am bopeth o addur...</desc>
+		<desc>Cawn sgwrs am unigrwydd dros y Nadolig. Cawn hefyd flas ar garol Ysgol Gymraeg Cwmbrân,...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pnlhvv.jpg" />
 	</programme>
 	<programme channel="s4c" start="20261207150000 +0000" stop="20261207150500 +0000">
@@ -7948,7 +7983,7 @@
 	</programme>
 	<programme channel="s4c" start="20261207190000 +0000" stop="20261207193000 +0000">
 		<title>Heno - Mon, 07 Dec 2026</title>
-		<desc>Rhaglen gylchgrawn nosweithiol gyda straeon o bob cwr o Gymru. Nightly magazine with st...</desc>
+		<desc>Cawn gwmni'r actor Iwan John yn y stiwdio i drafod Grito'r Hewl i Fethlehem Mk2, y dily...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pmb1c6.jpg" />
 	</programme>
 	<programme channel="s4c" start="20261207193000 +0000" stop="20261207200000 +0000">
@@ -8006,27 +8041,27 @@
 		<desc>Dydy Fflamingo ddim yn aros yn llonydd ddigon hir i'r criw ei fesur. Tybed oes ffordd a...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0p1njf3.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261208062500 +0000" stop="20261208063000 +0000">
+	<programme channel="s4c" start="20261208062500 +0000" stop="20261208063500 +0000">
 		<title>Blociau Cwestiynu - Cyfres 1: Pennod 3</title>
 		<desc>Mae Cer a Stop yn cwrdd â'r Broga Bach a'r Bloc Gweithredu, Hop. Mae Go, Hop a Stop yn ...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pq92q8.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261208063000 +0000" stop="20261208064500 +0000">
+	<programme channel="s4c" start="20261208063500 +0000" stop="20261208064500 +0000">
 		<title>Guto Gwningen - Cyfres 2: Hanes Dwndwr y Twnnel</title>
 		<desc>Mae Guto Gwningen a'i ffrindiau'n camgymryd synau Tomi Broch am anghenfil yn eu twneli....</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pb96kp.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261208064500 +0000" stop="20261208065500 +0000">
+	<programme channel="s4c" start="20261208064500 +0000" stop="20261208070000 +0000">
 		<title>Annibendod - Cyfres 1: Codi Arian</title>
 		<desc>Rhaid meddwl sut i godi arian i brynu offer chwaraeon newydd rhag ofn na fydd Gari Gofa...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0nmb9j4.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261208065500 +0000" stop="20261208070000 +0000">
+	<programme channel="s4c" start="20261208070000 +0000" stop="20261208070500 +0000">
 		<title>Sali Mali - Cyfres 3: Garddio</title>
 		<desc>Penderfyna Sali Mali a'i ffrindiau blannu hadau yn yr ardd. Ni all Jac Do aros i'r tyfu...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p097tqvr.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261208070000 +0000" stop="20261208071000 +0000">
+	<programme channel="s4c" start="20261208070500 +0000" stop="20261208071000 +0000">
 		<title>Odo - Cyfres 2: Cerdded yn eich cwsg!</title>
 		<desc>Mae'r banditos yn cystadlu yn erbyn ei gilydd i ennill cystadleuaeth 'Y Mwyaf a'r Gorau...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0ngfxwj.jpg" />
@@ -8036,12 +8071,12 @@
 		<desc>Pan fydd siarc rhesog yn llyncu camera sydd gan Ceri y crwban môr, ac yna yn bygwth Cer...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0p7br3j.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261208072500 +0000" stop="20261208074000 +0000">
+	<programme channel="s4c" start="20261208072500 +0000" stop="20261208073500 +0000">
 		<title>Ger a Gu - Cyfres 1: Gwdi pwy?</title>
 		<desc>Mae Grwmbaltwnc wedi gwneud ffrindiau gyda gwdihw ac mae'n siarad ag e bob nos. Grwmbal...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0p5j853.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261208074000 +0000" stop="20261208080000 +0000">
+	<programme channel="s4c" start="20261208073500 +0000" stop="20261208080000 +0000">
 		<title>Waw! - Cyfres 1: Waw! - Deunyddiau</title>
 		<desc>Ymunwch â Awi a chriw Waw i ddarganfod a rhyfeddu at bob math o ddeunyddiau rhyfeddol. ...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0n4kqmz.jpg" />
@@ -8051,97 +8086,97 @@
 		<desc>Mae Fflwff yn gadael olion traed mwdlyd ar hyd gobennydd Brethyn: a fydd e'n gallu dod ...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pf8nxq.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261208080500 +0000" stop="20261208082000 +0000">
+	<programme channel="s4c" start="20261208080500 +0000" stop="20261208081500 +0000">
 		<title>Twm Twrch - Cyfres 1: Celf a Di-crefft</title>
 		<desc>Mae Twrchelo yn beirniadu cystadleuaeth arlunio ac mae Dorti wedi  penderfynu cystadlu ...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pfd7z5.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261208082000 +0000" stop="20261208083000 +0000">
+	<programme channel="s4c" start="20261208081500 +0000" stop="20261208082500 +0000">
 		<title>Anifeiliaid Bach y Byd - Cyfres 1: Pennod 44</title>
 		<desc>Yn y rhaglen hon cwn yw'r thema - y ci anwes a'r ci gwyllt Affricanaidd. In this progra...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0p7hqdf.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261208083000 +0000" stop="20261208084500 +0000">
+	<programme channel="s4c" start="20261208082500 +0000" stop="20261208083500 +0000">
 		<title>Pentre Papur Pop - Cyfres 1: Brenhines Mai-Mai</title>
 		<desc>Ar yr antur popwych heddiw mae Mai-Mai yn frenhines am y diwrnod! A fedrith hi adfer ha...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0p9wpzd.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261208084500 +0000" stop="20261208090000 +0000">
+	<programme channel="s4c" start="20261208083500 +0000" stop="20261208085500 +0000">
 		<title>Awyr Iach - Cyfres 1: Pennod 7</title>
 		<desc>Huw a'r criw sy'n caslgu sbwriel ar un o draethau Ynys Môn, bydd Meia ac Elsa yn wyna a...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0bnffyf.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261208090000 +0000" stop="20261208091500 +0000">
+	<programme channel="s4c" start="20261208085500 +0000" stop="20261208090500 +0000">
 		<title>Popi'r Gath - Cyfres 1: Yr Wy</title>
 		<desc>Darganfu Owi wy Deryn y Bwn. Caiff y fam yr wy yn  ôl oherwydd dycnwch Popi a'i chriw! ...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p02j57dy.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261208091500 +0000" stop="20261208092500 +0000">
+	<programme channel="s4c" start="20261208090500 +0000" stop="20261208091500 +0000">
 		<title>Chwedlau Tinga Tinga - Cyfres 1: Pam fod Morfil yn Chwilstrellu</title>
 		<desc>Straeon lliwgar o Affrica am anifeiliaid y byd. Heddiw, cawn glywed pam mae Morfil yn c...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0nx4fpg.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261208092500 +0000" stop="20261208093500 +0000">
+	<programme channel="s4c" start="20261208091500 +0000" stop="20261208093000 +0000">
 		<title>Ein Byd Bach Ni - Cyfres 1: Canada</title>
 		<desc>Ymweliad â'r ail wlad fwyaf yn y byd o ran maint tir sydd yng Ngogledd America - Canada...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0dsvz6z.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261208093500 +0000" stop="20261208094500 +0000">
+	<programme channel="s4c" start="20261208093000 +0000" stop="20261208094000 +0000">
 		<title>Joni Jet - Cyfres 1: Trwbwl Dwbwl</title>
 		<desc>Mae Joni a Jini yn methu datrys eu gwahaniaethau. Ond diolch i beiriant clonio, maen nh...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0nbbhjm.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261208094500 +0000" stop="20261208100000 +0000">
+	<programme channel="s4c" start="20261208094000 +0000" stop="20261208100000 +0000">
 		<title>Ne-wff-ion - Cyfres 3: Pennod 6</title>
 		<desc>Heddiw byddwn yn holi ydi merched yn cael yr un chwarae teg a bechgyn mewn timau chwara...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0phytrw.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261208100000 +0000" stop="20261208101000 +0000">
+	<programme channel="s4c" start="20261208100000 +0000" stop="20261208101500 +0000">
 		<title>Caru Canu a Stori - Cyfres 2: Bwgan Brain</title>
 		<desc>Mae Bedwyr yn fwgan brain trist iawn - does dim trwyn ganddo! A fydd ei ffrindiau'n gal...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0b08yl7.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261208101000 +0000" stop="20261208102500 +0000">
+	<programme channel="s4c" start="20261208101500 +0000" stop="20261208103000 +0000">
 		<title>Jen a Jim Pob Dim - Cyfres 1: Ble'r Aeth yr Haul?</title>
 		<desc>Mae 'na swn rhyfedd iawn yn dod o'r gofod heddiw. Beth neu bwy sy'n gwneud y synau? The...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0p1ngkh.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261208102500 +0000" stop="20261208103000 +0000">
+	<programme channel="s4c" start="20261208103000 +0000" stop="20261208103500 +0000">
 		<title>Blociau Cwestiynu - Cyfres 1: Pennod 1</title>
 		<desc>Mae Cer yn cael popeth a phawb i symud! Ond aiff pethau o le - tan i Stop gyrraedd. Won...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pq92q8.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261208103000 +0000" stop="20261208104500 +0000">
+	<programme channel="s4c" start="20261208103500 +0000" stop="20261208105000 +0000">
 		<title>Guto Gwningen - Cyfres 2: Antur Fawr y Dylluan</title>
 		<desc>Mae Guto yn defnyddio model o Dylluan i ddychryn Hen Ben ond mae'n dychryn y gwiwerod h...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pb96dz.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261208104500 +0000" stop="20261208105500 +0000">
+	<programme channel="s4c" start="20261208105000 +0000" stop="20261208110000 +0000">
 		<title>Annibendod - Cyfres 1: Hadau Pw Pw</title>
 		<desc>Mae Gwyneth Gwrtaith wedi meddwl am gynllun busnes newydd sbon: gwerthu Hadau Adar Pw P...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0ls87w6.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261208105500 +0000" stop="20261208110000 +0000">
+	<programme channel="s4c" start="20261208110000 +0000" stop="20261208110500 +0000">
 		<title>Sali Mali - Cyfres 3: Jig-So Jac Do</title>
 		<desc>Ar ddamwain, mae Jac Do'n torri fâs Sali Mali wrth chwarae pêl-droed yn y ty! Jac Do ac...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p094j4lv.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261208110000 +0000" stop="20261208111000 +0000">
+	<programme channel="s4c" start="20261208110500 +0000" stop="20261208111500 +0000">
 		<title>Odo - Cyfres 2: Y Bwrdd Adar</title>
 		<desc>Mae Odo yn helpu'i dad i adeiladu bwrdd. Llanast llwyr. Odo tries to help his dad assem...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0ngfxwj.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261208111000 +0000" stop="20261208112500 +0000">
+	<programme channel="s4c" start="20261208111500 +0000" stop="20261208112500 +0000">
 		<title>Octonots - Cyfres 3: a'r Pengwiniaid Ymerodrol</title>
 		<desc>Mae'r Octonots yn dilyn mamau pengwin ymerodrol sydd ar eu ffordd adref at eu teuluoedd...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0p7br23.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261208112500 +0000" stop="20261208114000 +0000">
+	<programme channel="s4c" start="20261208112500 +0000" stop="20261208113500 +0000">
 		<title>Ger a Gu - Cyfres 1: Gem o Denis</title>
 		<desc>Mae un o dai llygod pêl tenis Bobi ar goll! Ond pwy fyddai'n cymryd cartref llygoden fe...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pnvgly.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261208114000 +0000" stop="20261208120000 +0000">
+	<programme channel="s4c" start="20261208113500 +0000" stop="20261208120000 +0000">
 		<title>Waw! - Cyfres 1: Waw! - Grymoedd</title>
 		<desc>Grymoedd yw'r thema y tro hwn! Ymunwch â Awi a chriw Waw i ddarganfod a mwynhau! Gravit...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0mvt5g5.jpg" />
@@ -8158,7 +8193,7 @@
 	</programme>
 	<programme channel="s4c" start="20261208123000 +0000" stop="20261208130000 +0000">
 		<title>Heno - Mon, 07 Dec 2026</title>
-		<desc>Rhaglen gylchgrawn nosweithiol gyda straeon o bob cwr o Gymru. Nightly magazine with st...</desc>
+		<desc>Cawn gwmni'r actor Iwan John yn y stiwdio i drafod Grito'r Hewl i Fethlehem Mk2, y dily...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pmb1c6.jpg" />
 	</programme>
 	<programme channel="s4c" start="20261208130000 +0000" stop="20261208133000 +0000">
@@ -8178,7 +8213,7 @@
 	</programme>
 	<programme channel="s4c" start="20261208140500 +0000" stop="20261208150000 +0000">
 		<title>Prynhawn Da - Tue, 08 Dec 2026</title>
-		<desc>Cyfres gylchgrawn gydag eitemau am lyfrau, coginio, ffasiwn a chyngor am bopeth o addur...</desc>
+		<desc>Cawn flas ar garol Ysgol Gymraeg Aberystwyth, yr ail yng Nghystadleuaeth Carol yr Wyl. ...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pnlhvv.jpg" />
 	</programme>
 	<programme channel="s4c" start="20261208150000 +0000" stop="20261208150500 +0000">
@@ -8243,7 +8278,7 @@
 	</programme>
 	<programme channel="s4c" start="20261208190000 +0000" stop="20261208193000 +0000">
 		<title>Heno - Tue, 08 Dec 2026</title>
-		<desc>Rhaglen gylchgrawn nosweithiol gyda straeon o bob cwr o Gymru. Nightly magazine with st...</desc>
+		<desc>Bydd Y Brodyr Gregory yn ymuno â ni i ddathlu deugain mlynedd ers rhyddhau eu halbwm cy...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pmb1c6.jpg" />
 	</programme>
 	<programme channel="s4c" start="20261208193000 +0000" stop="20261208200000 +0000">
@@ -8311,27 +8346,27 @@
 		<desc>O ble mae llaeth yn dod? Mae Hywel y ffermwr hudol yn dangos i Mari, Gwen, ac i ni sut ...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0b6k9t9.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261209070000 +0000" stop="20261209071000 +0000">
+	<programme channel="s4c" start="20261209070000 +0000" stop="20261209070500 +0000">
 		<title>Blwi - Cyfres 1: Cysgodion</title>
 		<desc>Mae Coco yn chwarae cysgodion gyda Blwi a Snicyrs, ond mae hi'n trio newid y rheolau. B...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0n0f1xd.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261209071000 +0000" stop="20261209072000 +0000">
+	<programme channel="s4c" start="20261209070500 +0000" stop="20261209071500 +0000">
 		<title>Shwshaswyn - Cyfres 1: Ffair</title>
 		<desc>Mae pawb wedi dod â danteithion yn ôl o'r ffair heddiw - candi fflos, cneuen goco ac af...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p06j4f78.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261209072000 +0000" stop="20261209073500 +0000">
+	<programme channel="s4c" start="20261209071500 +0000" stop="20261209072500 +0000">
 		<title>Caban Jam Gareth - Cyfres 1: Pennod 8</title>
 		<desc>Criw Ysgol Hamadryad sy'n helpu Gareth y tro hwn i greu 'bangar o gân' ar gyfer y Nadol...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0ppvxzl.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261209073500 +0000" stop="20261209074500 +0000">
+	<programme channel="s4c" start="20261209072500 +0000" stop="20261209074000 +0000">
 		<title>PiriPengwins - Cyfres 1: Pennod 5</title>
 		<desc>Granwen yn perswadio Pancos, Craff, Pigonwy a Bwrlwm i chwarae hoci. Granwen drags Panc...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pq7g0v.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261209074500 +0000" stop="20261209080000 +0000">
+	<programme channel="s4c" start="20261209074000 +0000" stop="20261209080000 +0000">
 		<title>Help Llaw - Cyfres 3: Teifi</title>
 		<desc>Wrth bod Harri a Harri Bach yn glanhau'r bondo, mae Hafwen yn cysylltu a'u danfon i drw...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0nklkxd.jpg" />
@@ -8341,42 +8376,42 @@
 		<desc>Mae Bip Bip, Pi Po, Bop a Bw wrth eu bodd gyda gair heddiw am ei fod yn felys ac yn fla...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0nz5n5n.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261209081000 +0000" stop="20261209082500 +0000">
+	<programme channel="s4c" start="20261209081000 +0000" stop="20261209082000 +0000">
 		<title>Digbi Draig - Cyfres 1: Digbi - nid Draig</title>
 		<desc>Mae Digbi yn poeni nad ydy e'n dda iawn am fod yn ddraig.  Dydy e ddim yn gallu hedfan ...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0phnqcw.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261209082500 +0000" stop="20261209084000 +0000">
+	<programme channel="s4c" start="20261209082000 +0000" stop="20261209083500 +0000">
 		<title>Parc Glan Gwil - Cyfres 1: Pennod 21</title>
 		<desc>Mae Cai Caffi'n trefnu noson byrgyrs yn y caffi, ond mae Sioned Siop yn cael trafferth ...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pj84jh.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261209084000 +0000" stop="20261209085000 +0000">
+	<programme channel="s4c" start="20261209083500 +0000" stop="20261209084500 +0000">
 		<title>Sion y Chef - Cyfres 1: Pedwar Mewn Coeden</title>
 		<desc>Mae Siôn, Sam, Sid a Mama Polenta'n sownd mewn coeden. Beth wnân nhw? Siôn, Sam, Sid an...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0nf1dx8.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261209085000 +0000" stop="20261209090500 +0000">
+	<programme channel="s4c" start="20261209084500 +0000" stop="20261209090000 +0000">
 		<title>Byd Tad-Cu - Cyfres 2: Arogl Flodau</title>
 		<desc>Mae Nel yn holi 'Pam bod arogl neis ar flodau?', ac mae Tad-cu'n adrodd stori am arddwr...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0p961pv.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261209090500 +0000" stop="20261209091000 +0000">
+	<programme channel="s4c" start="20261209090000 +0000" stop="20261209090500 +0000">
 		<title>Y Tralalas - Cyfres 1: Yn y Goedwig</title>
 		<desc>Yng nghanol y goedwig, allwch chi glywed yr holl synau gwahanol? Ma Harmoni, Melodi a B...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0p7bs6g.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261209091000 +0000" stop="20261209092000 +0000">
+	<programme channel="s4c" start="20261209090500 +0000" stop="20261209091500 +0000">
 		<title>Blero'n Mynd i Ocido - Cyfres 3: Bol yn Crynu</title>
 		<desc>A fydd Blero'n llwyddo i reoli'r crynu yn fol er mwyn perfformio fflip driphlyg yn y sy...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0p8fcbw.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261209092000 +0000" stop="20261209093500 +0000">
+	<programme channel="s4c" start="20261209091500 +0000" stop="20261209093000 +0000">
 		<title>Dal Dy Ddannedd - Cyfres 2: Ysgol Pontybrenin</title>
 		<desc>Timau o Ysgol Pontybrenin sy'n ymuno â Pwdryn a Melys i chwarae llond trol o gemau lliw...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pb16ck.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261209093500 +0000" stop="20261209094500 +0000">
+	<programme channel="s4c" start="20261209093000 +0000" stop="20261209094500 +0000">
 		<title>Mojo Swoptops - Cyfres 1: Nefoedd yr Adar</title>
 		<desc>Mae aderyn sydd ar goll angen help gleider Mojo a Bo i'w gludo adref!  A lost bird need...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0ndbwjk.jpg" />
@@ -8426,12 +8461,12 @@
 		<desc>Mae 'na rywbeth rhyfedd iawn yn digwydd i'r ardd; mae dail y coed wedi colli eu lliw ac...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0p1ng5m.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261209113000 +0000" stop="20261209114500 +0000">
+	<programme channel="s4c" start="20261209113000 +0000" stop="20261209114000 +0000">
 		<title>Abadas - Cyfres 1: Cwmwl</title>
 		<desc>Dim ond un o'r Abadas gall fynd i chwilio am y 'cwmwl', pam tybed? Join another fun-fil...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0ntcqhr.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261209114500 +0000" stop="20261209120000 +0000">
+	<programme channel="s4c" start="20261209114000 +0000" stop="20261209120000 +0000">
 		<title>Kim a Cai a Cranc - Cyfres 1: Pennod 7</title>
 		<desc>Mae Kim a Cai a Cranc yn cwrdd â Morlo dioglyd iawn. Kim, Cai and Cranc meet the very l...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0kntsqj.jpg" />
@@ -8448,7 +8483,7 @@
 	</programme>
 	<programme channel="s4c" start="20261209123000 +0000" stop="20261209130000 +0000">
 		<title>Heno - Tue, 08 Dec 2026</title>
-		<desc>Rhaglen gylchgrawn nosweithiol gyda straeon o bob cwr o Gymru. Nightly magazine with st...</desc>
+		<desc>Bydd Y Brodyr Gregory yn ymuno â ni i ddathlu deugain mlynedd ers rhyddhau eu halbwm cy...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pmb1c6.jpg" />
 	</programme>
 	<programme channel="s4c" start="20261209130000 +0000" stop="20261209133000 +0000">
@@ -8468,7 +8503,7 @@
 	</programme>
 	<programme channel="s4c" start="20261209140500 +0000" stop="20261209150000 +0000">
 		<title>Prynhawn Da - Wed, 09 Dec 2026</title>
-		<desc>Cyfres gylchgrawn gydag eitemau am lyfrau, coginio, ffasiwn a chyngor am bopeth o addur...</desc>
+		<desc>Bydd Megan Nobile yn rhannu ei dewis o lyfrau Nadolig, a chawn flas ar garol Ysgol yr H...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pnlhvv.jpg" />
 	</programme>
 	<programme channel="s4c" start="20261209150000 +0000" stop="20261209150500 +0000">
@@ -8496,12 +8531,12 @@
 		<desc>Dewch i mewn i'r cylch reslo gyda Gareth a chriw Bro Idris i weld os fydd y gân yn enni...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pmklv5.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261209163500 +0000" stop="20261209165000 +0000">
+	<programme channel="s4c" start="20261209163500 +0000" stop="20261209164500 +0000">
 		<title>Ger a Gu - Cyfres 1: Dirgelwch yn yr Awyr</title>
 		<desc>Mae Ger a Gu yn gallu arogli pîn-afalau ym mhobman ym Mhorthoer ond 'dy'n nhw methu dod...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pnvggc.jpg" />
 	</programme>
-	<programme channel="s4c" start="20261209165000 +0000" stop="20261209170000 +0000">
+	<programme channel="s4c" start="20261209164500 +0000" stop="20261209170000 +0000">
 		<title>Annibendod - Cyfres 1: Te Prynhawn</title>
 		<desc>Mae Gwyneth Gwrtaith yn cynnal te prynhawn. Ond mae pethau'n mynd yn anniben iawn pan b...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0l5s508.jpg" />
@@ -8533,7 +8568,7 @@
 	</programme>
 	<programme channel="s4c" start="20261209190000 +0000" stop="20261209193000 +0000">
 		<title>Heno - Wed, 09 Dec 2026</title>
-		<desc>Rhaglen gylchgrawn nosweithiol gyda straeon o bob cwr o Gymru. Nightly magazine with st...</desc>
+		<desc>Mae Daf Wyn wedi bod yng Nghrymych i sgwrsio â pherchnogion Siop Sian, sy'n ymddeol ar ...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pmb1c6.jpg" />
 	</programme>
 	<programme channel="s4c" start="20261209193000 +0000" stop="20261209200000 +0000">
@@ -8738,7 +8773,7 @@
 	</programme>
 	<programme channel="s4c" start="20261210123000 +0000" stop="20261210130000 +0000">
 		<title>Heno - Wed, 09 Dec 2026</title>
-		<desc>Rhaglen gylchgrawn nosweithiol gyda straeon o bob cwr o Gymru. Nightly magazine with st...</desc>
+		<desc>Mae Daf Wyn wedi bod yng Nghrymych i sgwrsio â pherchnogion Siop Sian, sy'n ymddeol ar ...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pmb1c6.jpg" />
 	</programme>
 	<programme channel="s4c" start="20261210130000 +0000" stop="20261210132500 +0000">
@@ -8758,7 +8793,7 @@
 	</programme>
 	<programme channel="s4c" start="20261210140500 +0000" stop="20261210150000 +0000">
 		<title>Prynhawn Da - Thu, 10 Dec 2026</title>
-		<desc>Cyfres gylchgrawn gydag eitemau am lyfrau, coginio, ffasiwn a chyngor am bopeth o addur...</desc>
+		<desc>Bydd Huw yn y stiwdio gyda'i awgrymiadau ffasiwn diweddaraf, a chawn gyngor coginio gan...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pnlhvv.jpg" />
 	</programme>
 	<programme channel="s4c" start="20261210150000 +0000" stop="20261210150500 +0000">
@@ -9058,7 +9093,7 @@
 	</programme>
 	<programme channel="s4c" start="20261211140500 +0000" stop="20261211150000 +0000">
 		<title>Prynhawn Da - Fri, 11 Dec 2026</title>
-		<desc>Cyfres gylchgrawn gydag eitemau am lyfrau, coginio, ffasiwn a chyngor am bopeth o addur...</desc>
+		<desc>Byddwn ni'n ffonio enillydd cystadleuaeth Nadolig Prynhawn Da. Bydd Sarah Louise yn tra...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pnlhvv.jpg" />
 	</programme>
 	<programme channel="s4c" start="20261211150000 +0000" stop="20261211150500 +0000">
@@ -9128,7 +9163,7 @@
 	</programme>
 	<programme channel="s4c" start="20261211190000 +0000" stop="20261211193000 +0000">
 		<title>Heno - Fri, 11 Dec 2026</title>
-		<desc>Rhaglen gylchgrawn nosweithiol gyda straeon o bob cwr o Gymru. Nightly magazine with st...</desc>
+		<desc>Bydd sêr y gyfres gomedi Gwagle, Jac Northfield a Gwion Ifan, yn ymuno â Trystan yn y s...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pmb1c6.jpg" />
 	</programme>
 	<programme channel="s4c" start="20261211193000 +0000" stop="20261211200000 +0000">
