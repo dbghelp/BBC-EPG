@@ -480,7 +480,7 @@
 	</programme>
 	<programme channel="bbcone" start="20261212121500 +0000" stop="20261212123000 +0000">
 		<title>The Football Interview - Series 2: Lucy Bronze and Alexia Putellas</title>
-		<desc>Bold, in-depth conversations full of insight about the nation's favourite sport.</desc>
+		<desc>Alexia Putellas and Lucy Bronze discuss their remarkable journeys.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0p5nxjx.jpg" />
 	</programme>
 	<programme channel="bbcone" start="20261212123000 +0000" stop="20261212144500 +0000">
@@ -612,7 +612,7 @@
 	<programme channel="bbcone" start="20261213131500 +0000" stop="20261213135000 +0000">
 		<title>Songs of Praise - Christmas Traditions</title>
 		<desc>Laura Wright explores the meaning and faith behind much-loved Christmas traditions.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p07zq95v.jpg" />
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0ps8982.jpg" />
 	</programme>
 	<programme channel="bbcone" start="20261213135000 +0000" stop="20261213140000 +0000">
 		<title>Lifeline - Soundabout</title>
@@ -656,7 +656,7 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0p9qbz6.jpg" />
 	</programme>
 	<programme channel="bbcone" start="20261213200000 +0000" stop="20261213210000 +0000">
-		<title>Antiques Roadshow - Series 49: 8. Dartington Estate 3</title>
+		<title>Antiques Roadshow - Series 49: 10. Dartington Estate 3</title>
 		<desc>The roadshow is at picturesque Dartington Estate near Totnes in Devon.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pbw9ly.jpg" />
 	</programme>
@@ -727,8 +727,8 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0g6j1tq.jpg" />
 	</programme>
 	<programme channel="bbctwo" start="20261209111500 +0000" stop="20261209130000 +0000">
-		<title>Politics Live - 09/12/2026</title>
-		<desc>The big political issues of the day.</desc>
+		<title>Politics Live - Is There Enough AI Regulation?</title>
+		<desc>Microsoft boss calls for urgent global action to reduce the risks posed by AI.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0mcfc71.jpg" />
 	</programme>
 	<programme channel="bbctwo" start="20261209130000 +0000" stop="20261209134500 +0000">
@@ -5408,8 +5408,8 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fj0528.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261209115500 +0000" stop="20261209130000 +0000">
-		<title>Politics Live - 09/12/2026</title>
-		<desc>The big political issues of the day.</desc>
+		<title>Politics Live - Is There Enough AI Regulation?</title>
+		<desc>Microsoft boss calls for urgent global action to reduce the risks posed by AI.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0mcfc71.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261209130000 +0000" stop="20261209140000 +0000">
@@ -6557,10 +6557,15 @@
 		<desc>The latest business news from London and around the world.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0hvws0j.jpg" />
 	</programme>
-	<programme channel="bbcparliament" start="20261209051500 +0000" stop="20261209070000 +0000">
-		<title>House of Lords - Health Bill, Part 2</title>
-		<desc>The eighth day of debate on the committee stage of the Health Bill, on Tuesday 8 December.</desc>
+	<programme channel="bbcparliament" start="20261209043000 +0000" stop="20261209062500 +0000">
+		<title>House of Lords - Health Bill</title>
+		<desc>The eighth day of debate on the committee stage of the Health Bill, on Tuesday 8 December</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p080fyr1.jpg" />
+	</programme>
+	<programme channel="bbcparliament" start="20261209062500 +0000" stop="20261209070000 +0000">
+		<title>Scottish First Minister's Questions - 08/12/2026</title>
+		<desc>Questions from backbench MSPs to John Swinney, the first minister, on Tuesday 8 December.</desc>
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p080fn4s.jpg" />
 	</programme>
 	<programme channel="bbcparliament" start="20261209070000 +0000" stop="20261209081000 +0000">
 		<title>House of Commons - Treasury Questions</title>
