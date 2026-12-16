@@ -51,7 +51,7 @@
 	</programme>
 	<programme channel="bbcone" start="20261216093000 +0000" stop="20261216104500 +0000">
 		<title>Morning Live - Series 8: 16/12/2026</title>
-		<desc>Morning Live at Christmas brings together the BBC’s most trusted experts.</desc>
+		<desc>Helen and Rav are joined by Owain Wyn Evans to discuss his Radio 2 Christmas show.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0nhggnm.jpg" />
 	</programme>
 	<programme channel="bbcone" start="20261216104500 +0000" stop="20261216113000 +0000">
@@ -687,8 +687,8 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0g6j1tq.jpg" />
 	</programme>
 	<programme channel="bbctwo" start="20261216111500 +0000" stop="20261216130000 +0000">
-		<title>Politics Live - 16/12/2026</title>
-		<desc>The big political issues of the day.</desc>
+		<title>Politics Live - Will the new £150 fee for the BBC be a tough sell?</title>
+		<desc>Andy Burnham says a mandatory £150 fee for all households will fund the BBC.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0mcfc71.jpg" />
 	</programme>
 	<programme channel="bbctwo" start="20261216130000 +0000" stop="20261216134500 +0000">
@@ -922,9 +922,9 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pqttw8.jpg" />
 	</programme>
 	<programme channel="bbctwo" start="20261218071500 +0000" stop="20261218080000 +0000">
-		<title>The Marvellous Miniature Workshop - Series 2: 6. Pub</title>
-		<desc>Sara Cox and the team recreate a glamorous landlady's beloved pub in miniature.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0psg5v4.jpg" />
+		<title>The Marvellous Miniature Workshop - Series 2: 8. Tall Ship</title>
+		<desc>Sara Cox and Lee recreate the magnificent tall ship that transformed a young sailor's life</desc>
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0psg5vq.jpg" />
 	</programme>
 	<programme channel="bbctwo" start="20261218080000 +0000" stop="20261218090000 +0000">
 		<title>The Great British Winter - Series 1: 3. Forests</title>
@@ -5236,30 +5236,10 @@
 		<desc>The latest news from the BBC.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fj0528.jpg" />
 	</programme>
-	<programme channel="bbcnews" start="20261216110000 +0000" stop="20261216113000 +0000">
+	<programme channel="bbcnews" start="20261216110000 +0000" stop="20261216140000 +0000">
 		<title>BBC News - 16/12/2026</title>
 		<desc>The latest news from the BBC.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fj0528.jpg" />
-	</programme>
-	<programme channel="bbcnews" start="20261216113000 +0000" stop="20261216114500 +0000">
-		<title>Business Today - 16/12/2026</title>
-		<desc>The latest business news from London and around the world.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0hvws0j.jpg" />
-	</programme>
-	<programme channel="bbcnews" start="20261216114500 +0000" stop="20261216115500 +0000">
-		<title>BBC News - 16/12/2026</title>
-		<desc>The latest news from the BBC.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fj0528.jpg" />
-	</programme>
-	<programme channel="bbcnews" start="20261216115500 +0000" stop="20261216130000 +0000">
-		<title>Politics Live - 16/12/2026</title>
-		<desc>The big political issues of the day.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0mcfc71.jpg" />
-	</programme>
-	<programme channel="bbcnews" start="20261216130000 +0000" stop="20261216140000 +0000">
-		<title>BBC News at One - 16/12/2026</title>
-		<desc>The latest national and international news from the BBC.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fk7mhm.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261216140000 +0000" stop="20261216143000 +0000">
 		<title>BBC News Now - 16/12/2026</title>
@@ -7534,7 +7514,7 @@
 	<programme channel="s4c" start="20261216202500 +0000" stop="20261216205500 +0000">
 		<title>Y Deis - Cyfres 2: Pennod 10</title>
 		<desc>Cwis llawn gwybodaeth, strategaeth a bach o lwc! Yn cystadlu am y Jacpot mae timau o Ga...</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pf6h3j.jpg" />
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0ptj6r7.jpg" />
 	</programme>
 	<programme channel="s4c" start="20261216205500 +0000" stop="20261216210000 +0000">
 		<title>Newyddion S4C - Wed, 16 Dec 2026 20:55</title>
@@ -7547,7 +7527,7 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pp414t.jpg" />
 	</programme>
 	<programme channel="s4c" start="20261216220500 +0000" stop="20261216230500 +0000">
-		<title>Noson Lawen - Cyfres 2026/27: Pedair</title>
+		<title>Noson Lawen - Cyfres 2026/27: Noson Lawen: Pedair</title>
 		<desc>Meinir Gwilym, Gwyneth Glyn, Siân James a Gwenan Gibbard sy'n croesawu rhai o artistiai...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0psgm62.jpg" />
 	</programme>
@@ -8034,7 +8014,7 @@
 	<programme channel="s4c" start="20261218130000 +0000" stop="20261218133000 +0000">
 		<title>Y Deis - Cyfres 2: Pennod 10</title>
 		<desc>Cwis llawn gwybodaeth, strategaeth a bach o lwc! Yn cystadlu am y Jacpot mae timau o Ga...</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pf6h3j.jpg" />
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0ptj6r7.jpg" />
 	</programme>
 	<programme channel="s4c" start="20261218133000 +0000" stop="20261218140000 +0000">
 		<title>Sgwrs Dan y Lloer - Cyfres 8: Robin McBryde</title>
@@ -8057,7 +8037,7 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pfftgl.jpg" />
 	</programme>
 	<programme channel="s4c" start="20261218150500 +0000" stop="20261218160000 +0000">
-		<title>Noson Lawen - Cyfres 2026/27: Bangor Uchaf</title>
+		<title>Noson Lawen - Cyfres 2026/27: Noson Lawen: Bangor Uchaf</title>
 		<desc>Cyfle i ddathlu 50 mlynedd o Undeb Myfyrwyr Cymraeg Bangor. UMCB at 50 with Ffion Dafis...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0psglz9.jpg" />
 	</programme>
@@ -8257,7 +8237,7 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pfftgl.jpg" />
 	</programme>
 	<programme channel="s4c" start="20261219193000 +0000" stop="20261219203000 +0000">
-		<title>Noson Lawen - Cyfres 2026/27: Sioeau Cerdd</title>
+		<title>Noson Lawen - Cyfres 2026/27: Noson Lawen: Sioeau Cerdd</title>
 		<desc>Glitz a razzmatazz gydag Owain Williams a Celyn Cartwright yn cyflwyno sêr y sioeau cer...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0psgmt7.jpg" />
 	</programme>
@@ -8369,7 +8349,7 @@
 	<programme channel="s4c" start="20261220110000 +0000" stop="20261220113000 +0000">
 		<title>Y Deis - Cyfres 2: Pennod 9</title>
 		<desc>Cwis llawn gwybodaeth, strategaeth a bach o lwc! Yn cystadlu am y Jacpot mae timau o Ga...</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pf6h3j.jpg" />
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0ptj6nb.jpg" />
 	</programme>
 	<programme channel="s4c" start="20261220113000 +0000" stop="20261220120000 +0000">
 		<title>Dechrau Canu Dechrau Canmol - Dathlu Undeb y Mamau</title>
