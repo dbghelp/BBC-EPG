@@ -468,28 +468,28 @@
 		<desc>A mother and her kids learn they have a connection to the original Ghostbusters.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0hkj318.jpg" />
 	</programme>
-	<programme channel="bbcone" start="20261219154500 +0000" stop="20261219172500 +0000">
+	<programme channel="bbcone" start="20261219154500 +0000" stop="20261219174000 +0000">
 		<title>Final Score - 2026/27: 19/12/2026</title>
 		<desc>Jason Mohammad and guests bring you all the latest football scores, results and reaction.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0p5pd54.png" />
 	</programme>
-	<programme channel="bbcone" start="20261219172500 +0000" stop="20261219173500 +0000">
+	<programme channel="bbcone" start="20261219174000 +0000" stop="20261219175000 +0000">
 		<title>BBC Weekend News - Evening News: 19/12/2026</title>
 		<desc>The latest national and international news from the BBC.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0g6cmtt.jpg" />
 	</programme>
-	<programme channel="bbcone" start="20261219173500 +0000" stop="20261219174500 +0000">
+	<programme channel="bbcone" start="20261219175000 +0000" stop="20261219180000 +0000">
 		<title>BBC London - Evening News: 19/12/2026</title>
 		<desc>The latest news, sport and weather from London.
 </desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0dkt7rv.jpg" />
 	</programme>
-	<programme channel="bbcone" start="20261219174500 +0000" stop="20261219183000 +0000">
+	<programme channel="bbcone" start="20261219180000 +0000" stop="20261219184500 +0000">
 		<title>Alan Carr's Picture Slam - Series 4: 9. Celebrity Christmas Picture Slam</title>
 		<desc>Three celebrity teams go head-to-head to win £10,000 for their chosen charities.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pps9lh.jpg" />
 	</programme>
-	<programme channel="bbcone" start="20261219183000 +0000" stop="20261219211000 +0000">
+	<programme channel="bbcone" start="20261219184500 +0000" stop="20261219211000 +0000">
 		<title>Strictly Come Dancing - Series 24: The Final</title>
 		<desc>After 13 weeks of competition, it's the biggest night in the ballroom - the grand final.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0p9qbz6.jpg" />
@@ -734,7 +734,7 @@
 	<programme channel="bbctwo" start="20261216183000 +0000" stop="20261216190000 +0000">
 		<title>Strictly - It Takes Two - Series 24: Episode 58</title>
 		<desc>Another of the final couples joins Ellie Taylor on the sofa.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pc205f.jpg" />
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0ptn5l1.jpg" />
 	</programme>
 	<programme channel="bbctwo" start="20261216190000 +0000" stop="20261216200000 +0000">
 		<title>A Mary Berry Christmas</title>
@@ -6426,50 +6426,60 @@
 		<desc>The statement on the white paper on the BBC including the plan to replace the licence fee.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0ptk41g.jpg" />
 	</programme>
-	<programme channel="bbcparliament" start="20261216140500 +0000" stop="20261216193000 +0000">
+	<programme channel="bbcparliament" start="20261216140500 +0000" stop="20261216205500 +0000">
 		<title>House of Commons - 16/12/2026</title>
 		<desc>Coverage of the day's proceedings in the House of Commons on Wednesday 16 December.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p080fyn9.jpg" />
 	</programme>
-	<programme channel="bbcparliament" start="20261216193000 +0000" stop="20261216220000 +0000">
-		<title>House of Lords - 16/12/2026</title>
-		<desc>Coverage of proceedings in the House of Lords on Wednesday 16 December.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p080fyr1.jpg" />
+	<programme channel="bbcparliament" start="20261216205500 +0000" stop="20261216214500 +0000">
+		<title>Senedd Cymru - Welsh Parliament - International Strategy for Wales</title>
+		<desc>Coverage of the statement by the first minister on the international strategy for Wales.</desc>
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p08cvcml.jpg" />
 	</programme>
-	<programme channel="bbcparliament" start="20261216220000 +0000" stop="20261216223500 +0000">
+	<programme channel="bbcparliament" start="20261216214500 +0000" stop="20261216220000 +0000">
+		<title>House of Lords - FCA Motor Finance Question</title>
+		<desc>Private notice question on the FCA decision to withdraw its motor finance redress scheme.</desc>
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0ptn1l9.jpg" />
+	</programme>
+	<programme channel="bbcparliament" start="20261216220000 +0000" stop="20261216224000 +0000">
 		<title>Prime Minister's Questions - 16/12/2026</title>
 		<desc>Questions to Louise Haigh, the first secretary of state, standing in for Andy Burnham.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0ptlc5q.jpg" />
 	</programme>
-	<programme channel="bbcparliament" start="20261216223500 +0000" stop="20261216232000 +0000">
+	<programme channel="bbcparliament" start="20261216224000 +0000" stop="20261216232000 +0000">
 		<title>Lords Questions - 16/12/2026</title>
 		<desc>Questions in the House of Lords to government ministers on Wednesday 16 December.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p080fz9n.jpg" />
 	</programme>
-	<programme channel="bbcparliament" start="20261216232000 +0000" stop="20261216233000 +0000">
+	<programme channel="bbcparliament" start="20261216232000 +0000" stop="20261216233500 +0000">
 		<title>House of Lords - Social Care Reform Statement</title>
 		<desc>Statement on social care reform and the report from Baroness Casey on adult social care.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p080fyr1.jpg" />
 	</programme>
-	<programme channel="bbcparliament" start="20261216233000 +0000" stop="20261217013000 +0000">
+	<programme channel="bbcparliament" start="20261216233500 +0000" stop="20261217012500 +0000">
 		<title>House of Lords - Representation of the People Bill, Part 1</title>
 		<desc>The seventh day of debate on the committee stage of the Representation of the People Bill.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p080fyr1.jpg" />
 	</programme>
-	<programme channel="bbcparliament" start="20261217013000 +0000" stop="20261217033000 +0000">
+	<programme channel="bbcparliament" start="20261217012500 +0000" stop="20261217030500 +0000">
 		<title>House of Lords - Representation of the People Bill, Part 2</title>
 		<desc>The seventh day of debate on the committee stage of the Representation of the People Bill.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p080fyr1.jpg" />
 	</programme>
-	<programme channel="bbcparliament" start="20261217033000 +0000" stop="20261217053000 +0000">
-		<title>House of Lords - Representation of the People Bill, Part 3</title>
-		<desc>The seventh day of debate on the committee stage of the Representation of the People Bill.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p080fyr1.jpg" />
-	</programme>
-	<programme channel="bbcparliament" start="20261217053000 +0000" stop="20261217065500 +0000">
+	<programme channel="bbcparliament" start="20261217030500 +0000" stop="20261217035500 +0000">
 		<title>House of Lords - BBC White Paper Statement</title>
 		<desc>Statement in the House of Lords by DCMS minister Baroness Twycross on the BBC white paper.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p080fyr1.jpg" />
+	</programme>
+	<programme channel="bbcparliament" start="20261217035500 +0000" stop="20261217042500 +0000">
+		<title>Scottish Parliament - Deputy First Minister's Questions</title>
+		<desc>Questions in the Scottish Parliament to the deputy first minister Jenny Gilruth.</desc>
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p01lccdz.jpg" />
+	</programme>
+	<programme channel="bbcparliament" start="20261217042500 +0000" stop="20261217065500 +0000">
+		<title>Select Committees - Education Committee on the Education Regulator Ofsted</title>
+		<desc>The Education select committee session on the work of Ofsted, on Tuesday 15 December.</desc>
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0ptc90x.jpg" />
 	</programme>
 	<programme channel="bbcparliament" start="20261217065500 +0000" stop="20261217072000 +0000">
 		<title>House of Commons - Women and Equalities Questions</title>
