@@ -123,7 +123,7 @@
 	</programme>
 	<programme channel="bbcone" start="20261217190000 +0000" stop="20261217193000 +0000">
 		<title>The One Show - One Big Thank You Christmas Special</title>
-		<desc>Famous faces help Alex Jones, Roman Kemp and Lauren Laverne surprise local heroes.</desc>
+		<desc>Famous faces surprise local heroes. Plus Miranda Hart and Sarah Hadland on the sofa.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0p4hsgz.jpg" />
 	</programme>
 	<programme channel="bbcone" start="20261217193000 +0000" stop="20261217200000 +0000">
@@ -343,7 +343,7 @@
 	<programme channel="bbcone" start="20261219154500 +0000" stop="20261219174000 +0000">
 		<title>Final Score - 2026/27: 19/12/2026</title>
 		<desc>Jason Mohammad and guests bring you all the latest football scores, results and reaction.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0p5pd54.png" />
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0ptrhh5.jpg" />
 	</programme>
 	<programme channel="bbcone" start="20261219174000 +0000" stop="20261219175000 +0000">
 		<title>BBC Weekend News - Evening News: 19/12/2026</title>
@@ -683,8 +683,8 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0g6j1tq.jpg" />
 	</programme>
 	<programme channel="bbctwo" start="20261217121500 +0000" stop="20261217130000 +0000">
-		<title>Politics Live - 17/12/2026</title>
-		<desc>The big political issues of the day.</desc>
+		<title>Politics Live - Andy Burnham’s Blueprint for Britain</title>
+		<desc>The prime minister sets out his ten-year plan.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0mcfc71.jpg" />
 	</programme>
 	<programme channel="bbctwo" start="20261217130000 +0000" stop="20261217134500 +0000">
@@ -3386,8 +3386,8 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p07tm0ww.jpg" />
 	</programme>
 	<programme channel="cbeebies" start="20261217185000 +0000" stop="20261217185800 +0000">
-		<title>CBeebies Bedtime Stories - New and Trending: 17/12/2026</title>
-		<desc>A different story read each night just before bedtime.</desc>
+		<title>CBeebies Bedtime Stories - New and Trending: Andy Day - Christmas Is in The Little Things</title>
+		<desc>Andy Day reads a festive book all about the special moments that make Christmas magic.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0psk4x8.jpg" />
 	</programme>
 	<programme channel="cbeebies" start="20261217185800 +0000" stop="20261218053000 +0000">
@@ -5162,15 +5162,10 @@
 		<desc>The latest news from the BBC.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fj0528.jpg" />
 	</programme>
-	<programme channel="bbcnews" start="20261217120000 +0000" stop="20261217123000 +0000">
-		<title>BBC News Now - 17/12/2026</title>
-		<desc>All the big stories, live as they happen, presented by Lucy Hockings.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fnmx95.jpg" />
-	</programme>
-	<programme channel="bbcnews" start="20261217123000 +0000" stop="20261217130000 +0000">
-		<title>BBC News Now - 17/12/2026</title>
-		<desc>All the big stories, live as they happen, presented by Lucy Hockings.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fnmx95.jpg" />
+	<programme channel="bbcnews" start="20261217120000 +0000" stop="20261217130000 +0000">
+		<title>BBC News - 17/12/2026</title>
+		<desc>The latest news from the BBC.</desc>
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fj0528.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261217130000 +0000" stop="20261217140000 +0000">
 		<title>BBC News at One - 17/12/2026</title>
@@ -5298,8 +5293,8 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fj0528.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261218013000 +0000" stop="20261218020000 +0000">
-		<title>The Interface - 18/12/2026</title>
-		<desc>The show that brings you the tech stories that matter most to you.</desc>
+		<title>The Interface - Your Gadgets Are Listening. Now What?</title>
+		<desc>Thomas Germain and Jessica Maddox wear gadgets that record everything. It gets awkward.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0phgsm3.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261218020000 +0000" stop="20261218023000 +0000">
@@ -5583,8 +5578,8 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fj0528.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261219033000 +0000" stop="20261219040000 +0000">
-		<title>The Media Show - 19/12/2026</title>
-		<desc>A global, topical weekly show that lifts the hood on the entertainment and news business.</desc>
+		<title>The Media Show - The Future of BBC Funding</title>
+		<desc>The British government’s plans for the future funding of the BBC.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0hrb70c.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261219040000 +0000" stop="20261219043000 +0000">
@@ -5633,8 +5628,8 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fj0528.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261219083000 +0000" stop="20261219090000 +0000">
-		<title>The Media Show - 19/12/2026</title>
-		<desc>A global, topical weekly show that lifts the hood on the entertainment and news business.</desc>
+		<title>The Media Show - The Future of BBC Funding</title>
+		<desc>The British government’s plans for the future funding of the BBC.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0hrb70c.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261219090000 +0000" stop="20261219100000 +0000">
@@ -5688,8 +5683,8 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fj0528.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261219143000 +0000" stop="20261219150000 +0000">
-		<title>The Media Show - 19/12/2026</title>
-		<desc>A global, topical weekly show that lifts the hood on the entertainment and news business.</desc>
+		<title>The Media Show - The Future of BBC Funding</title>
+		<desc>The British government’s plans for the future funding of the BBC.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0hrb70c.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261219150000 +0000" stop="20261219153000 +0000">
@@ -5833,8 +5828,8 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fj0528.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261220063000 +0000" stop="20261220070000 +0000">
-		<title>The Media Show - 19/12/2026</title>
-		<desc>A global, topical weekly show that lifts the hood on the entertainment and news business.</desc>
+		<title>The Media Show - The Future of BBC Funding</title>
+		<desc>The British government’s plans for the future funding of the BBC.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0hrb70c.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261220070000 +0000" stop="20261220073000 +0000">
@@ -5993,8 +5988,8 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fj0528.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261221003000 +0000" stop="20261221010000 +0000">
-		<title>The Media Show - 19/12/2026</title>
-		<desc>A global, topical weekly show that lifts the hood on the entertainment and news business.</desc>
+		<title>The Media Show - The Future of BBC Funding</title>
+		<desc>The British government’s plans for the future funding of the BBC.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0hrb70c.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261221010000 +0000" stop="20261221013000 +0000">
@@ -6003,8 +5998,8 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fj0528.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261221013000 +0000" stop="20261221020000 +0000">
-		<title>The Interface - 18/12/2026</title>
-		<desc>The show that brings you the tech stories that matter most to you.</desc>
+		<title>The Interface - Your Gadgets Are Listening. Now What?</title>
+		<desc>Thomas Germain and Jessica Maddox wear gadgets that record everything. It gets awkward.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0phgsm3.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261221020000 +0000" stop="20261221023000 +0000">
@@ -6238,8 +6233,8 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fjvy7w.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261221223000 +0000" stop="20261221230000 +0000">
-		<title>The Media Show - 19/12/2026</title>
-		<desc>A global, topical weekly show that lifts the hood on the entertainment and news business.</desc>
+		<title>The Media Show - The Future of BBC Funding</title>
+		<desc>The British government’s plans for the future funding of the BBC.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0hrb70c.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261221230000 +0000" stop="20261222000000 +0000">
@@ -6347,17 +6342,22 @@
 		<desc>Coverage of questions to culture secretary Lisa Nandy on Thursday 17 December.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p080fyn9.jpg" />
 	</programme>
-	<programme channel="bbcparliament" start="20261217103000 +0000" stop="20261217120000 +0000">
-		<title>House of Commons - Prime Minister's Statement on the 10 Year Plan</title>
-		<desc>The statement by prime minister Andy Burnham on his 10 Year Plan for government.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p080fyn9.jpg" />
-	</programme>
-	<programme channel="bbcparliament" start="20261217120000 +0000" stop="20261217130000 +0000">
+	<programme channel="bbcparliament" start="20261217103000 +0000" stop="20261217113000 +0000">
 		<title>House of Commons - Commons Business Questions</title>
 		<desc>Questions to Alan Campbell, the leader of the Commons, on Thursday 17 December.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p080fyn9.jpg" />
 	</programme>
-	<programme channel="bbcparliament" start="20261217130000 +0000" stop="20261217173000 +0000">
+	<programme channel="bbcparliament" start="20261217113000 +0000" stop="20261217130000 +0000">
+		<title>House of Commons - Prime Minister's Statement on the 10 Year Plan</title>
+		<desc>The statement by prime minister Andy Burnham on his 10 Year Plan for government.</desc>
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p080fyn9.jpg" />
+	</programme>
+	<programme channel="bbcparliament" start="20261217130000 +0000" stop="20261217140000 +0000">
+		<title>House of Commons - Provisional Local Government Finance Settlement Statement</title>
+		<desc>Coverage of the statement on the provisional local government finance settlement.</desc>
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p080fyn9.jpg" />
+	</programme>
+	<programme channel="bbcparliament" start="20261217140000 +0000" stop="20261217173000 +0000">
 		<title>House of Commons - 17/12/2026</title>
 		<desc>Coverage of the day's proceedings in the House of Commons on Thursday 17 December.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p080fyn9.jpg" />
@@ -7740,7 +7740,7 @@
 	<programme channel="s4c" start="20261218174500 +0000" stop="20261218180000 +0000">
 		<title>Newyddion Ni - Fri, 18 Dec 2026</title>
 		<desc>Rhaglen newyddion i bobl ifanc.  A news programme for youngsters.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0p4hr7g.jpg" />
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0ptq97z.jpg" />
 	</programme>
 	<programme channel="s4c" start="20261218180000 +0000" stop="20261218183000 +0000">
 		<title>Portmeirion - Cyfres 1: Pennod 5</title>
@@ -8350,7 +8350,7 @@
 	<programme channel="s4c" start="20261221200000 +0000" stop="20261221205500 +0000">
 		<title>Sgwrs Dan y Lloer - Cyfres 8: Sgwrs Dan y Lloer: Aled Jones</title>
 		<desc>Dan olau'r lloer yn Llundain, mi fydda ni'n sgwrsio gydag un o leisiau mwyaf adnabyddus...</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pnw51g.jpg" />
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0ptqq4z.jpg" />
 	</programme>
 	<programme channel="s4c" start="20261221205500 +0000" stop="20261221210000 +0000">
 		<title>Newyddion S4C - Mon, 21 Dec 2026 20:55</title>
