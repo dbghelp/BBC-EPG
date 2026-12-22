@@ -330,16 +330,11 @@
 		<desc>The latest national and international news from the BBC.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fk7mhm.jpg" />
 	</programme>
-	<programme channel="bbcone" start="20261224133000 +0000" stop="20261224133500 +0000">
+	<programme channel="bbcone" start="20261224133000 +0000" stop="20261224134000 +0000">
 		<title>BBC London - Lunchtime News: 24/12/2026</title>
 		<desc>The latest news, sport and weather from London.
 </desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0dkt7rv.jpg" />
-	</programme>
-	<programme channel="bbcone" start="20261224133500 +0000" stop="20261224134000 +0000">
-		<title>BBC News at One - 24/12/2026</title>
-		<desc>The latest national and international news from the BBC.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fk7mhm.jpg" />
 	</programme>
 	<programme channel="bbcone" start="20261224134000 +0000" stop="20261224150500 +0000">
 		<title>Despicable Me 4</title>
@@ -1242,7 +1237,7 @@
 	</programme>
 	<programme channel="bbcthree" start="20261222190000 +0000" stop="20261222190500 +0000">
 		<title>The Catch Up - 22/12/2026</title>
-		<desc>A round-up of the day's news.</desc>
+		<desc>A round-up of the day's news with Lola Schroer.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0m3sddg.jpg" />
 	</programme>
 	<programme channel="bbcthree" start="20261222190500 +0000" stop="20261222200500 +0000">
@@ -4855,12 +4850,7 @@
 		<desc>The latest news from the BBC.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fj0528.jpg" />
 	</programme>
-	<programme channel="bbcnews" start="20261222103000 +0000" stop="20261222110000 +0000">
-		<title>BBC News - 22/12/2026</title>
-		<desc>The latest news from the BBC.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fj0528.jpg" />
-	</programme>
-	<programme channel="bbcnews" start="20261222110000 +0000" stop="20261222113000 +0000">
+	<programme channel="bbcnews" start="20261222103000 +0000" stop="20261222113000 +0000">
 		<title>BBC News - 22/12/2026</title>
 		<desc>The latest news from the BBC.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fj0528.jpg" />
@@ -5041,8 +5031,8 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0hvws0j.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261223034500 +0000" stop="20261223040000 +0000">
-		<title>Asia Specific - 23/12/2026</title>
-		<desc>Insights and conversations on the stories shaping Asia Pacific. Hosted by Mariko Oi.</desc>
+		<title>Asia Specific - Does Military Service Prepare Conscripts to Fight?</title>
+		<desc>Does Taiwan’s year-long military service help prepare its soldiers if China makes a move?</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0n24m0y.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261223040000 +0000" stop="20261223043000 +0000">
@@ -5056,8 +5046,8 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0hvws0j.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261223044500 +0000" stop="20261223050000 +0000">
-		<title>Asia Specific - 23/12/2026</title>
-		<desc>Insights and conversations on the stories shaping Asia Pacific. Hosted by Mariko Oi.</desc>
+		<title>Asia Specific - Does Military Service Prepare Conscripts to Fight?</title>
+		<desc>Does Taiwan’s year-long military service help prepare its soldiers if China makes a move?</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0n24m0y.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261223050000 +0000" stop="20261223053000 +0000">
@@ -5673,7 +5663,7 @@
 	<programme channel="bbcnews" start="20261225163000 +0000" stop="20261225170000 +0000">
 		<title>Talking Movies - Review of 2026</title>
 		<desc>This year's cinematic trends and how the industry has responded to the challenges of AI.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0c80mhr.jpg" />
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pvm857.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261225170000 +0000" stop="20261225173000 +0000">
 		<title>BBC News - 25/12/2026</title>
@@ -5743,7 +5733,7 @@
 	<programme channel="bbcnews" start="20261225223000 +0000" stop="20261225230000 +0000">
 		<title>Talking Movies - Review of 2026</title>
 		<desc>This year's cinematic trends and how the industry has responded to the challenges of AI.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0c80mhr.jpg" />
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pvm857.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261225230000 +0000" stop="20261225233000 +0000">
 		<title>BBC News - 25/12/2026</title>
@@ -5783,7 +5773,7 @@
 	<programme channel="bbcnews" start="20261226023000 +0000" stop="20261226030000 +0000">
 		<title>Talking Movies - Review of 2026</title>
 		<desc>This year's cinematic trends and how the industry has responded to the challenges of AI.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0c80mhr.jpg" />
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pvm857.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261226030000 +0000" stop="20261226033000 +0000">
 		<title>BBC News - 26/12/2026</title>
@@ -5803,7 +5793,7 @@
 	<programme channel="bbcnews" start="20261226043000 +0000" stop="20261226050000 +0000">
 		<title>The Travel Show - Winter Warmers: Best Bits</title>
 		<desc>A delve into the archive to bring you some of our favourite winter warmers.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p01s92th.jpg" />
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pvnjfb.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261226050000 +0000" stop="20261226053000 +0000">
 		<title>BBC News - 26/12/2026</title>
@@ -5868,7 +5858,7 @@
 	<programme channel="bbcnews" start="20261226113000 +0000" stop="20261226120000 +0000">
 		<title>Talking Movies - Review of 2026</title>
 		<desc>This year's cinematic trends and how the industry has responded to the challenges of AI.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0c80mhr.jpg" />
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pvm857.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261226120000 +0000" stop="20261226123000 +0000">
 		<title>BBC News - 26/12/2026</title>
@@ -5918,7 +5908,7 @@
 	<programme channel="bbcnews" start="20261226163000 +0000" stop="20261226170000 +0000">
 		<title>Talking Movies - Review of 2026</title>
 		<desc>This year's cinematic trends and how the industry has responded to the challenges of AI.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0c80mhr.jpg" />
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pvm857.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261226170000 +0000" stop="20261226180000 +0000">
 		<title>BBC News - 26/12/2026</title>
@@ -5983,7 +5973,7 @@
 	<programme channel="bbcnews" start="20261227003000 +0000" stop="20261227010000 +0000">
 		<title>Talking Movies - Review of 2026</title>
 		<desc>This year's cinematic trends and how the industry has responded to the challenges of AI.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0c80mhr.jpg" />
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pvm857.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261227010000 +0000" stop="20261227013000 +0000">
 		<title>BBC News - 27/12/2026</title>
@@ -6346,7 +6336,7 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0p1wbm0.jpg" />
 	</programme>
 	<programme channel="bbcalba" start="20261223222500 +0000" stop="20261223235000 +0000">
-		<title>Niteworks - Solas na Maidne  - Series 1: Episode 2</title>
+		<title>Niteworks - Solas na Maidne  - Series 1: 2. Solas na Maidne beò aig an O2 Academy</title>
 		<desc>Niteworks bid an emotional farewell at Glasgow's sold-out O2 Academy.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pt51bx.jpg" />
 	</programme>
@@ -7143,7 +7133,7 @@
 	<programme channel="s4c" start="20261223170000 +0000" stop="20261223172500 +0000">
 		<title>Lôn Dirgelion - Cyfres 1: Y Gelyn Anorchfygol</title>
 		<desc>Mae gelyn bach dirgel yn ymosod ar y Swyddog Paxton a'r Ditectif Macfflêr. A mysterious...</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pj818n.jpg" />
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pvlk4g.jpg" />
 	</programme>
 	<programme channel="s4c" start="20261223172500 +0000" stop="20261223173500 +0000">
 		<title>Dennis a Dannedd - Cyfres 1: Y Goeden Ffa Whilber Rhan 2</title>
@@ -7206,7 +7196,7 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pp41gp.jpg" />
 	</programme>
 	<programme channel="s4c" start="20261223231000 +0000" stop="20261224001500 +0000">
-		<title>Noson Lawen - Cyfres 2026/27: Noson Lawen: Sioeau Cerdd</title>
+		<title>Noson Lawen - Cyfres 2026/27: Sioeau Cerdd</title>
 		<desc>Glitz a razzmatazz gydag Owain Williams a Celyn Cartwright yn cyflwyno sêr y sioeau cer...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0psgmt7.jpg" />
 	</programme>
@@ -7421,14 +7411,14 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0ngt7v4.jpg" />
 	</programme>
 	<programme channel="s4c" start="20261224164500 +0000" stop="20261224170000 +0000">
-		<title>Parc Glan Gwil - Cyfres 2: Pennod 13</title>
+		<title>Parc Glan Gwil - Cyfres 2: Nadolig Llawen</title>
 		<desc>Mae hi'n Nadolig yn y Parc ac mae pawb yn edrych mlaen i ymweliad Siôn Corn. It's time ...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0p8cbpy.jpg" />
 	</programme>
 	<programme channel="s4c" start="20261224170000 +0000" stop="20261224173000 +0000">
 		<title>Tekkers - Cyfres 3: Nadolig Masinincla V Y Castell</title>
 		<desc>Ysgol Maesincla v Ysgol Y Castell sy'n cystadlu mewn rhifyn Nadolig o'r gystadleuaeth p...</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0p5p229.jpg" />
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pvlmsg.jpg" />
 	</programme>
 	<programme channel="s4c" start="20261224173000 +0000" stop="20261224180000 +0000">
 		<title>Nadolig Shrek</title>
@@ -7461,7 +7451,7 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0ptqk8f.jpg" />
 	</programme>
 	<programme channel="s4c" start="20261224210000 +0000" stop="20261224220000 +0000">
-		<title>Noson Lawen - Cyfres 2026/27: Noson Lawen: Hwyl yr Wyl</title>
+		<title>Noson Lawen - Cyfres 2026/27: Hwyl yr Wyl</title>
 		<desc>Eleri Siôn sy'n dathlu'r Wyl mewn steil, yng nghwmni sêr byd y pantomeim Cymraeg. Eleri...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0psgdmd.jpg" />
 	</programme>
@@ -7521,7 +7511,7 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0mf44dg.jpg" />
 	</programme>
 	<programme channel="s4c" start="20261225071000 +0000" stop="20261225072000 +0000">
-		<title>Parc Glan Gwil - Cyfres 2: Pennod 13</title>
+		<title>Parc Glan Gwil - Cyfres 2: Nadolig Llawen</title>
 		<desc>Mae hi'n Nadolig yn y Parc ac mae pawb yn edrych mlaen i ymweliad Siôn Corn. It's time ...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0p8cbpy.jpg" />
 	</programme>
@@ -7621,7 +7611,7 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pmmqnh.jpg" />
 	</programme>
 	<programme channel="s4c" start="20261225140000 +0000" stop="20261225145500 +0000">
-		<title>Noson Lawen - Cyfres 2026/27: Noson Lawen: Hwyl yr Wyl</title>
+		<title>Noson Lawen - Cyfres 2026/27: Hwyl yr Wyl</title>
 		<desc>Eleri Siôn sy'n dathlu'r Wyl mewn steil, yng nghwmni sêr byd y pantomeim Cymraeg. Eleri...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0psgdmd.jpg" />
 	</programme>
@@ -7753,7 +7743,7 @@
 	<programme channel="s4c" start="20261226102000 +0000" stop="20261226105000 +0000">
 		<title>Tekkers - Cyfres 3: Nadolig Masinincla V Y Castell</title>
 		<desc>Ysgol Maesincla v Ysgol Y Castell sy'n cystadlu mewn rhifyn Nadolig o'r gystadleuaeth p...</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0p5p229.jpg" />
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pvlmsg.jpg" />
 	</programme>
 	<programme channel="s4c" start="20261226105000 +0000" stop="20261226115000 +0000">
 		<title>Mabinogi-ogi - Mabinogi-ogi: Gwenhwyfar</title>
@@ -7771,7 +7761,7 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0prkn1g.jpg" />
 	</programme>
 	<programme channel="s4c" start="20261226134500 +0000" stop="20261226144500 +0000">
-		<title>Sgwrs Dan y Lloer - Cyfres 8: Sgwrs Dan y Lloer: Aled Jones</title>
+		<title>Sgwrs Dan y Lloer - Cyfres 8: Aled Jones</title>
 		<desc>Dan olau'r lloer yn Llundain, mi fydda ni'n sgwrsio gydag un o leisiau mwyaf adnabyddus...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0ptqq4z.jpg" />
 	</programme>
@@ -7791,12 +7781,12 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0ptlnql.jpg" />
 	</programme>
 	<programme channel="s4c" start="20261226193000 +0000" stop="20261226202500 +0000">
-		<title>Cefn Gwlad - Cyfres 2026/27: Cefn Gwlad: Bois y Gilfach</title>
+		<title>Cefn Gwlad - Cyfres 2026/27: Bois y Gilfach</title>
 		<desc>Mari Lovgreen sy'n dathlu'r Nadolig gyda chôr llawn direidi - Bois y Gilfach. Mari Lovg...</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0ny0wzd.jpg" />
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pvnd0c.jpg" />
 	</programme>
 	<programme channel="s4c" start="20261226202500 +0000" stop="20261226210000 +0000">
-		<title>Y Cyfweliad - Cyfres 2: Y Cyfweliad: Caryl Parry Jones</title>
+		<title>Y Cyfweliad - Cyfres 2: Caryl Parry Jones</title>
 		<desc>Mae'r criw yn holi'r gantores a chyflwynydd Caryl Parry Jones. 'Does dim cwestiwn yn rh...</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0ptz848.jpg" />
 	</programme>
@@ -7813,7 +7803,7 @@
 	<programme channel="s4c" start="20261226233000 +0000" stop="20261227001500 +0000">
 		<title>Cymry Feiral: Yn Glits i Gyd</title>
 		<desc>Rhaglen gomedi `pry-ar-y-wal` Nadoligaidd, gyda doniau dynwaredol Geraint Rhys Edwards....</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p091lns6.jpg" />
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pvlg3j.jpg" />
 	</programme>
 	<programme channel="s4c" start="20261227001500 +0000" stop="20261227060000 +0000">
 		<title>Watch Live</title>
