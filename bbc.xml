@@ -239,7 +239,7 @@
 	<programme channel="bbcone" start="20261225172000 +0000" stop="20261225184000 +0000">
 		<title>Strictly Come Dancing - Series 24: Christmas Special</title>
 		<desc>Vying to be crowned Christmas champion 2026 are six fan-favourite celebrities.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0p9qbz6.jpg" />
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pvysr5.jpg" />
 	</programme>
 	<programme channel="bbcone" start="20261225184000 +0000" stop="20261225194000 +0000">
 		<title>Michael McIntyre's The Wheel - Series 7: 7. Michael McIntyre’s Christmas Wheel</title>
@@ -895,7 +895,7 @@
 	<programme channel="bbctwo" start="20261226011500 +0000" stop="20261226023000 +0000">
 		<title>Strictly Come Dancing - Series 24: Christmas Special</title>
 		<desc>Vying to be crowned Christmas champion 2026 are six fan-favourite celebrities.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0p9qbz6.jpg" />
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pvysr5.jpg" />
 	</programme>
 	<programme channel="bbctwo" start="20261226023000 +0000" stop="20261226035500 +0000">
 		<title>Despicable Me 4</title>
@@ -1256,7 +1256,7 @@
 	</programme>
 	<programme channel="bbcthree" start="20261224190000 +0000" stop="20261224190500 +0000">
 		<title>The Catch Up - 24/12/2026</title>
-		<desc>A round-up of the day's news.</desc>
+		<desc>A round-up of the day's news with Aisling Taylor.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0m3sddg.jpg" />
 	</programme>
 	<programme channel="bbcthree" start="20261224190500 +0000" stop="20261224193000 +0000">
@@ -5475,10 +5475,15 @@
 		<desc>BBC News reflects on significant events for the royal family this year.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0ptqwrz.jpg" />
 	</programme>
-	<programme channel="bbcnews" start="20261226090000 +0000" stop="20261226100000 +0000">
+	<programme channel="bbcnews" start="20261226090000 +0000" stop="20261226093000 +0000">
 		<title>BBC News - 26/12/2026</title>
 		<desc>The latest news from the BBC.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fj0528.jpg" />
+	</programme>
+	<programme channel="bbcnews" start="20261226093000 +0000" stop="20261226100000 +0000">
+		<title>Review - 2026: 3. The Year in Sport</title>
+		<desc>BBC News looks at some of the year's biggest sporting moments.</desc>
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0ptqwxt.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261226100000 +0000" stop="20261226103000 +0000">
 		<title>BBC News - 26/12/2026</title>
@@ -5681,9 +5686,9 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pcxb6q.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261227073000 +0000" stop="20261227080000 +0000">
-		<title>BBC News - 27/12/2026</title>
-		<desc>The latest news from the BBC.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fj0528.jpg" />
+		<title>Review - 2026: 2. The Royal Year</title>
+		<desc>BBC News reflects on significant events for the royal family this year.</desc>
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0ptqwrz.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261227080000 +0000" stop="20261227083000 +0000">
 		<title>BBC News - 27/12/2026</title>
@@ -5691,14 +5696,19 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fj0528.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261227083000 +0000" stop="20261227090000 +0000">
+		<title>Review - 2026: 1. The Biggest Stories</title>
+		<desc>BBC News looks back at some of the biggest stories of the year.</desc>
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0ptqwnw.jpg" />
+	</programme>
+	<programme channel="bbcnews" start="20261227090000 +0000" stop="20261227093000 +0000">
 		<title>BBC News - 27/12/2026</title>
 		<desc>The latest news from the BBC.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fj0528.jpg" />
 	</programme>
-	<programme channel="bbcnews" start="20261227090000 +0000" stop="20261227100000 +0000">
-		<title>BBC News - 27/12/2026</title>
-		<desc>The latest news from the BBC.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fj0528.jpg" />
+	<programme channel="bbcnews" start="20261227093000 +0000" stop="20261227100000 +0000">
+		<title>AI Decoded - The Year in Artificial Intelligence</title>
+		<desc>AI Decoded looks at the year's developments in artificial intelligence.</desc>
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0l50q1s.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20261227100000 +0000" stop="20261227103000 +0000">
 		<title>BBC News - 27/12/2026</title>
