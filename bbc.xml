@@ -125,22 +125,22 @@
 		<desc>Comedy featuring a pair of unlikely travelling companions, Gerry and Cat.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0psqb7n.jpg" />
 	</programme>
-	<programme channel="bbcone" start="20270102221000 +0000" stop="20270102222500 +0000">
+	<programme channel="bbcone" start="20270102221000 +0000" stop="20270102223000 +0000">
 		<title>BBC Weekend News - Late News: 02/01/2027</title>
 		<desc>The latest national and international news from the BBC.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0g6cmtt.jpg" />
 	</programme>
-	<programme channel="bbcone" start="20270102222500 +0000" stop="20270102235500 +0000">
+	<programme channel="bbcone" start="20270102223000 +0000" stop="20270103000000 +0000">
 		<title>Match of the Day - 02/01/2027</title>
 		<desc>The first MOTD of 2027 features highlights from eight Premier League matches.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pwyn0y.jpg" />
 	</programme>
-	<programme channel="bbcone" start="20270102235500 +0000" stop="20270103000000 +0000">
+	<programme channel="bbcone" start="20270103000000 +0000" stop="20270103000500 +0000">
 		<title>Weather for the Week Ahead - 02/01/2027</title>
 		<desc>Detailed weather forecast.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0dc8npj.jpg" />
 	</programme>
-	<programme channel="bbcone" start="20270103000000 +0000" stop="20270103060000 +0000">
+	<programme channel="bbcone" start="20270103000500 +0000" stop="20270103060000 +0000">
 		<title>Joins BBC News - 03/01/2027</title>
 		<desc>BBC One joins the BBC's rolling news channel for a night of news.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0g6cmtt.jpg" />
@@ -5088,7 +5088,7 @@
 	<programme channel="bbcscotland" start="20270102191500 +0000" stop="20270102201500 +0000">
 		<title>Sportscene: Premiership Highlights - 02/01/2027</title>
 		<desc>Highlights from weekend's fixtures in the Scottish Premiership.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0jfvl6m.jpg" />
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0px2302.jpg" />
 	</programme>
 	<programme channel="bbcscotland" start="20270102201500 +0000" stop="20270102204500 +0000">
 		<title>When Scotland Met Boston</title>
@@ -5390,15 +5390,10 @@
 		<desc>Highlights from the BBC Scotland channel. </desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0nfw934.jpg" />
 	</programme>
-	<programme channel="bbcnews" start="20270102060000 +0000" stop="20270102063000 +0000">
+	<programme channel="bbcnews" start="20270102060000 +0000" stop="20270102070000 +0000">
 		<title>BBC News - 02/01/2027</title>
 		<desc>The latest news from the BBC.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fj0528.jpg" />
-	</programme>
-	<programme channel="bbcnews" start="20270102063000 +0000" stop="20270102070000 +0000">
-		<title>Tech Now - Weather Balloons: Forecasting the Future</title>
-		<desc>The high-altitude balloons being deployed to power more accurate weather forecasts.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0prgqf1.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20270102070000 +0000" stop="20270102073000 +0000">
 		<title>Signed: BBC News - 02/01/2027</title>
@@ -5406,19 +5401,14 @@
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0pcxb6q.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20270102073000 +0000" stop="20270102080000 +0000">
-		<title>What Happened? - Artemis II: Return to the Moon</title>
-		<desc>Four astronauts. One historic mission. Venturing further from earth than ever before.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0ncmzcf.jpg" />
-	</programme>
-	<programme channel="bbcnews" start="20270102080000 +0000" stop="20270102083000 +0000">
 		<title>BBC News - 02/01/2027</title>
 		<desc>The latest news from the BBC.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fj0528.jpg" />
 	</programme>
-	<programme channel="bbcnews" start="20270102083000 +0000" stop="20270102090000 +0000">
-		<title>The President's Path - Trump's 2026, Ups and Downs: Part 2</title>
-		<desc>A look back on the second half of 2026 as major global events unfolded.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0kl4r55.jpg" />
+	<programme channel="bbcnews" start="20270102080000 +0000" stop="20270102090000 +0000">
+		<title>BBC News - 02/01/2027</title>
+		<desc>The latest news from the BBC.</desc>
+		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fj0528.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20270102090000 +0000" stop="20270102100000 +0000">
 		<title>BBC News - 02/01/2027</title>
@@ -5435,15 +5425,10 @@
 		<desc>The latest news from the BBC.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fj0528.jpg" />
 	</programme>
-	<programme channel="bbcnews" start="20270102110000 +0000" stop="20270102113000 +0000">
+	<programme channel="bbcnews" start="20270102110000 +0000" stop="20270102120000 +0000">
 		<title>BBC News - 02/01/2027</title>
 		<desc>The latest news from the BBC.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fj0528.jpg" />
-	</programme>
-	<programme channel="bbcnews" start="20270102113000 +0000" stop="20270102120000 +0000">
-		<title>The Engineers - Flying at the Edge</title>
-		<desc>Aviation is being reimagined: vertical take-off passenger cars for cities.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0p3y0h6.png" />
 	</programme>
 	<programme channel="bbcnews" start="20270102120000 +0000" stop="20270102123000 +0000">
 		<title>BBC News - 02/01/2027</title>
@@ -5455,25 +5440,15 @@
 		<desc>The latest news from the BBC.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fj0528.jpg" />
 	</programme>
-	<programme channel="bbcnews" start="20270102130000 +0000" stop="20270102133000 +0000">
+	<programme channel="bbcnews" start="20270102130000 +0000" stop="20270102140000 +0000">
 		<title>BBC News - 02/01/2027</title>
 		<desc>The latest news from the BBC.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fj0528.jpg" />
 	</programme>
-	<programme channel="bbcnews" start="20270102133000 +0000" stop="20270102140000 +0000">
-		<title>The Climate Question - Does Clean Tech Harm the Planet?</title>
-		<desc>Mining lithium and copper is vital for clean energy, but could also hurt the environment.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0nc7wt0.jpg" />
-	</programme>
-	<programme channel="bbcnews" start="20270102140000 +0000" stop="20270102143000 +0000">
+	<programme channel="bbcnews" start="20270102140000 +0000" stop="20270102150000 +0000">
 		<title>BBC News - 02/01/2027</title>
 		<desc>The latest news from the BBC.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fj0528.jpg" />
-	</programme>
-	<programme channel="bbcnews" start="20270102143000 +0000" stop="20270102150000 +0000">
-		<title>Fighting For Freedom: Bilal Fawaz</title>
-		<desc>The story of the British champion boxer who remains without a British passport.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0nzkbgw.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20270102150000 +0000" stop="20270102153000 +0000">
 		<title>BBC News - 02/01/2027</title>
@@ -5485,15 +5460,10 @@
 		<desc>The latest news from the BBC.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fj0528.jpg" />
 	</programme>
-	<programme channel="bbcnews" start="20270102160000 +0000" stop="20270102163000 +0000">
+	<programme channel="bbcnews" start="20270102160000 +0000" stop="20270102170000 +0000">
 		<title>BBC News - 02/01/2027</title>
 		<desc>The latest news from the BBC.</desc>
 		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0fj0528.jpg" />
-	</programme>
-	<programme channel="bbcnews" start="20270102163000 +0000" stop="20270102170000 +0000">
-		<title>The President's Path - Trump's 2026, Ups and Downs: Part 2</title>
-		<desc>A look back on the second half of 2026 as major global events unfolded.</desc>
-		<icon src="https://ichef.bbci.co.uk/images/ic/462x260/p0kl4r55.jpg" />
 	</programme>
 	<programme channel="bbcnews" start="20270102170000 +0000" stop="20270102180000 +0000">
 		<title>BBC News - 02/01/2027</title>
